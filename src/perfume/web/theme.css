@@ -1,0 +1,29 @@
+.theme-toggle,.mast .theme-toggle,.drawer-bar .theme-toggle{
+  width:auto; flex:none; padding:7px 12px; border:1px solid currentColor; border-radius:20px;
+  background:transparent; color:inherit; font:500 13px/1.3 system-ui,sans-serif; cursor:pointer;
+}
+.theme-toggle:hover,.mast .theme-toggle:hover,.drawer-bar .theme-toggle:hover{background:#a98d6026}
+:root[data-theme="light"]{
+  color-scheme:light; --ink:#302922; --paper:#f8f5ef; --surface:#fffdf9; --muted:#66594c;
+  --line:#d5cbbd; --rule:#d5cbbd; --accent:#705034; --rust:#553d28;
+  background:var(--paper); color:var(--ink);
+}
+[data-theme="light"] :is(button:not(.theme-toggle,.ghost,.remove,.portrait),.mast .compass-link){
+  background:#463528; color:#fff9f0;
+}
+[data-theme="light"] #families button:not([aria-pressed="true"]){background:transparent;color:var(--ink)}
+[data-theme="light"] :is(.mast,.mast .dropdown,.mast details form,.pick-grid article,input,select,.compass-form select,.edit,.edit:nth-child(2)){
+  background:var(--surface); color:var(--ink); border-color:var(--line);
+}
+[data-theme="light"] :is(.count,.bottle small,.pick-grid small){color:var(--muted)}
+[data-theme="light"] :is(#nav-count,.mast .dropdown a:hover){background:#e8dfd2;color:var(--ink)}
+[data-theme="light"] :is(.mast,.mast .utility){border-color:var(--line)}
+[data-theme="light"] .edit{background:#e4e9df}
+[data-theme="light"] .edit:nth-child(2){background:#ecded6}
+[data-theme="light"] .atlas-tab{background:#463528;color:#fff9f0}
+[data-theme="light"] .drawer-bar .theme-toggle{background:transparent;color:var(--ink)}
+@media(max-width:780px){
+  header nav:has(.theme-toggle){height:auto;min-height:64px;flex-wrap:wrap;padding:9px 0}
+  header nav div:has(>.theme-toggle){flex-wrap:wrap;gap:8px 12px}
+  .drawer-bar{gap:9px}
+}
